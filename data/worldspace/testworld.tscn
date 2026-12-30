@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://d0wesu385jbhb"]
+
+[ext_resource type="PackedScene" uid="uid://bcp78xdhktqff" path="res://assets/graphics/trees/models/pine_shore_b.glb" id="1_j48rk"]
+[ext_resource type="PackedScene" uid="uid://ck5tme5asgecf" path="res://assets/graphics/trees/models/redcedar_western_a.glb" id="2_1cmwc"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_ieo0u"]
+
+[node name="Node3D" type="Node3D" unique_id=1920012151]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2139013752]
+transform = Transform3D(31.211874, 0, 0, 0, 0.09491235, 0, 0, 0, 31.491919, 0, -0.025775015, 0)
+mesh = SubResource("BoxMesh_ieo0u")
+
+[node name="pine_shore_b" parent="." unique_id=1598533165 instance=ExtResource("1_j48rk")]
+transform = Transform3D(-0.47080538, 0, 0.8822371, 0, 1, 0, -0.8822371, 0, -0.47080538, -3.2070284, 0.48126793, 3.3151746)
+
+[node name="redcedar_western_a" parent="." unique_id=1379488359 instance=ExtResource("2_1cmwc")]
+transform = Transform3D(0.74158335, 0, 0.67086077, 0, 1, 0, -0.67086077, 0, 0.74158335, 1.6908865, 0.5528374, -1.8765917)

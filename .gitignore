@@ -3,7 +3,7 @@
 #File Paths Blocked
 .godot/
 /android/
-assets
+data/assets
 
 #File Extensions Blocked
 *.fbx
