@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d0wesu385jbhb"]
 
-[ext_resource type="PackedScene" uid="uid://bcp78xdhktqff" path="res://assets/graphics/trees/models/pine_shore_b.glb" id="1_j48rk"]
-[ext_resource type="PackedScene" uid="uid://ck5tme5asgecf" path="res://assets/graphics/trees/models/redcedar_western_a.glb" id="2_1cmwc"]
+[ext_resource type="PackedScene" uid="uid://bcp78xdhktqff" path="res://data/assets/graphics/trees/models/pine_shore_b.glb" id="1_j48rk"]
+[ext_resource type="PackedScene" uid="uid://ck5tme5asgecf" path="res://data/assets/graphics/trees/models/redcedar_western_a.glb" id="2_1cmwc"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_ieo0u"]
 
