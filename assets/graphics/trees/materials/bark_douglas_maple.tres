@@ -1,0 +1,14 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/graphics/trees/textures/bark_douglas_maple_albedo.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/graphics/trees/textures/bark_douglas_maple_orm.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/graphics/trees/textures/bark_douglas_maple_normal.png" id="3"]
+
+[resource]
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1")
+orm_texture = ExtResource("2")
+normal_enabled = true
+normal_texture = ExtResource("3")
+ao_light_affect = 0.25
+texture_filter = 5
