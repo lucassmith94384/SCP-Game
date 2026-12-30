@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/graphics/trees/shaders/leaves.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/graphics/undergrowth/textures/leaves_labrador_tea_albedo.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/graphics/undergrowth/textures/leaves_labrador_tea_normal.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/graphics/undergrowth/textures/leaves_labrador_tea_orm.png" id="4"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/albedo_texture = ExtResource("2")
+shader_parameter/normal_texture = ExtResource("3")
+shader_parameter/orm_texture = ExtResource("4")
+shader_parameter/roughness = 1.0
+shader_parameter/translucency = 0.12

@@ -4,12 +4,16 @@ render_mode cull_disabled, diffuse_burley, specular_schlick_ggx;
 
 uniform sampler2D albedo_texture : source_color, filter_linear_mipmap_anisotropic, repeat_disable;
 uniform sampler2D normal_texture : hint_normal, filter_linear_mipmap_anisotropic, repeat_disable;
+// Optional PBR map: R occlusion, G roughness. Left empty it changes nothing.
+uniform sampler2D orm_texture : hint_default_white, filter_linear_mipmap_anisotropic, repeat_disable;
 uniform vec4 tint : source_color = vec4(1.0);
 uniform float normal_strength : hint_range(0.0, 2.0) = 0.8;
 uniform float roughness : hint_range(0.0, 1.0) = 0.8;
 uniform float specular : hint_range(0.0, 1.0) = 0.2;
 // Sunlight that shines through the leaves.
 uniform float translucency : hint_range(0.0, 1.0) = 0.25;
+// Colour of the leaf backs, for plants with pale or rusty undersides. White changes nothing.
+uniform vec4 underside : source_color = vec4(1.0);
 uniform float cutoff : hint_range(0.0, 1.0) = 0.5;
 
 void fragment() {
@@ -24,10 +28,13 @@ void fragment() {
 		NORMAL = -NORMAL;
 	}
 	// COLOR.r is the baked crown shadow.
-	ALBEDO = tex.rgb * tint.rgb * COLOR.r;
+	ALBEDO = tex.rgb * tint.rgb * COLOR.r * (FRONT_FACING ? vec3(1.0) : underside.rgb);
 	NORMAL_MAP = texture(normal_texture, UV).rgb;
 	NORMAL_MAP_DEPTH = normal_strength;
-	ROUGHNESS = roughness;
+	vec3 orm = texture(orm_texture, UV).rgb;
+	AO = orm.r;
+	AO_LIGHT_AFFECT = 0.3;
+	ROUGHNESS = roughness * orm.g;
 	SPECULAR = specular;
 	BACKLIGHT = ALBEDO * translucency;
 }
