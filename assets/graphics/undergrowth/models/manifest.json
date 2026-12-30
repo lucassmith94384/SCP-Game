@@ -1,0 +1,242 @@
+{
+ "blueberry_oval_leaf_a": {
+  "species": "oval_leaf_blueberry",
+  "description": "Full-grown, airy and layered, with berries",
+  "height_m": 1.66,
+  "width_m": 2.38,
+  "triangles": {
+   "LOD0": 3544,
+   "LOD1": 2
+  },
+  "billboard_from_m": 22,
+  "hide_from_m": 110
+ },
+ "blueberry_oval_leaf_b": {
+  "species": "oval_leaf_blueberry",
+  "description": "Low, browsed by deer",
+  "height_m": 1.01,
+  "width_m": 1.86,
+  "triangles": {
+   "LOD0": 1920,
+   "LOD1": 2
+  },
+  "billboard_from_m": 18,
+  "hide_from_m": 90
+ },
+ "menziesia_rusty_a": {
+  "species": "rusty_menziesia",
+  "description": "Tall and straggly, branches in tiers, in flower",
+  "height_m": 2.07,
+  "width_m": 3.18,
+  "triangles": {
+   "LOD0": 3380,
+   "LOD1": 2
+  },
+  "billboard_from_m": 24,
+  "hide_from_m": 122
+ },
+ "menziesia_rusty_b": {
+  "species": "rusty_menziesia",
+  "description": "Younger, half height",
+  "height_m": 1.43,
+  "width_m": 2.73,
+  "triangles": {
+   "LOD0": 1900,
+   "LOD1": 2
+  },
+  "billboard_from_m": 21,
+  "hide_from_m": 103
+ },
+ "devils_club_a": {
+  "species": "devils_club",
+  "description": "Mature thicket with berry cones",
+  "height_m": 2.21,
+  "width_m": 3.53,
+  "triangles": {
+   "LOD0": 3246,
+   "LOD1": 2
+  },
+  "billboard_from_m": 25,
+  "hide_from_m": 126
+ },
+ "devils_club_b": {
+  "species": "devils_club",
+  "description": "Young plant, chest-high leaves",
+  "height_m": 1.13,
+  "width_m": 2.22,
+  "triangles": {
+   "LOD0": 1462,
+   "LOD1": 2
+  },
+  "billboard_from_m": 19,
+  "hide_from_m": 94
+ },
+ "thimbleberry_a": {
+  "species": "thimbleberry",
+  "description": "Thicket in flower and fruit",
+  "height_m": 1.3,
+  "width_m": 1.86,
+  "triangles": {
+   "LOD0": 3914,
+   "LOD1": 2
+  },
+  "billboard_from_m": 20,
+  "hide_from_m": 99
+ },
+ "thimbleberry_b": {
+  "species": "thimbleberry",
+  "description": "Low patch",
+  "height_m": 0.79,
+  "width_m": 1.12,
+  "triangles": {
+   "LOD0": 2336,
+   "LOD1": 2
+  },
+  "billboard_from_m": 17,
+  "hide_from_m": 84
+ },
+ "labrador_tea_a": {
+  "species": "labrador_tea",
+  "description": "Dense bog bush in flower",
+  "height_m": 0.71,
+  "width_m": 1.41,
+  "triangles": {
+   "LOD0": 2904,
+   "LOD1": 2
+  },
+  "billboard_from_m": 16,
+  "hide_from_m": 81
+ },
+ "labrador_tea_b": {
+  "species": "labrador_tea",
+  "description": "Small clump",
+  "height_m": 0.42,
+  "width_m": 0.88,
+  "triangles": {
+   "LOD0": 1452,
+   "LOD1": 2
+  },
+  "billboard_from_m": 15,
+  "hide_from_m": 73
+ },
+ "currant_stink_a": {
+  "species": "stink_currant",
+  "description": "Tall streamside bush with strings of blue berries",
+  "height_m": 2.14,
+  "width_m": 2.28,
+  "triangles": {
+   "LOD0": 3200,
+   "LOD1": 2
+  },
+  "billboard_from_m": 25,
+  "hide_from_m": 124
+ },
+ "currant_stink_b": {
+  "species": "stink_currant",
+  "description": "Younger, half height",
+  "height_m": 1.25,
+  "width_m": 1.73,
+  "triangles": {
+   "LOD0": 1544,
+   "LOD1": 2
+  },
+  "billboard_from_m": 19,
+  "hide_from_m": 97
+ },
+ "dogwood_red_osier_a": {
+  "species": "red_osier_dogwood",
+  "description": "Full thicket, flowers and white berries, red stems",
+  "height_m": 2.45,
+  "width_m": 3.3,
+  "triangles": {
+   "LOD0": 3348,
+   "LOD1": 2
+  },
+  "billboard_from_m": 27,
+  "hide_from_m": 134
+ },
+ "dogwood_red_osier_b": {
+  "species": "red_osier_dogwood",
+  "description": "Low regrowth, very red",
+  "height_m": 1.38,
+  "width_m": 2.39,
+  "triangles": {
+   "LOD0": 1628,
+   "LOD1": 2
+  },
+  "billboard_from_m": 20,
+  "hide_from_m": 101
+ },
+ "fern_sword_a": {
+  "species": "western_sword_fern",
+  "description": "Old crown, waist-high, dead fronds around the foot",
+  "height_m": 0.85,
+  "width_m": 2.14,
+  "triangles": {
+   "LOD0": 3100,
+   "LOD1": 2
+  },
+  "billboard_from_m": 17,
+  "hide_from_m": 86
+ },
+ "fern_sword_b": {
+  "species": "western_sword_fern",
+  "description": "Younger, knee-high",
+  "height_m": 0.57,
+  "width_m": 1.39,
+  "triangles": {
+   "LOD0": 1424,
+   "LOD1": 2
+  },
+  "billboard_from_m": 15,
+  "hide_from_m": 77
+ },
+ "fern_wood_a": {
+  "species": "spreading_wood_fern",
+  "description": "Full crown of lacy fronds",
+  "height_m": 0.71,
+  "width_m": 2.05,
+  "triangles": {
+   "LOD0": 2320,
+   "LOD1": 2
+  },
+  "billboard_from_m": 16,
+  "hide_from_m": 81
+ },
+ "fern_wood_b": {
+  "species": "spreading_wood_fern",
+  "description": "Small, low",
+  "height_m": 0.47,
+  "width_m": 1.33,
+  "triangles": {
+   "LOD0": 1240,
+   "LOD1": 2
+  },
+  "billboard_from_m": 15,
+  "hide_from_m": 74
+ },
+ "fern_ostrich_a": {
+  "species": "ostrich_fern",
+  "description": "Tall vase of plumes with spore fronds",
+  "height_m": 1.35,
+  "width_m": 1.96,
+  "triangles": {
+   "LOD0": 1970,
+   "LOD1": 2
+  },
+  "billboard_from_m": 20,
+  "hide_from_m": 100
+ },
+ "fern_ostrich_b": {
+  "species": "ostrich_fern",
+  "description": "Younger vase, knee-high",
+  "height_m": 0.83,
+  "width_m": 1.17,
+  "triangles": {
+   "LOD0": 1186,
+   "LOD1": 2
+  },
+  "billboard_from_m": 17,
+  "hide_from_m": 85
+ }
+}
