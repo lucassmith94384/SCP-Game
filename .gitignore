@@ -1,3 +1,26 @@
 # Godot 4+ specific ignores
+
+#File Paths Blocked
 .godot/
 /android/
+assets
+
+#File Extensions Blocked
+*.fbx
+*.obj
+*.mtl
+*.glb
+*.gltf
+*.blend
+*.blend1
+*.dae
+*.3ds
+*.max
+*.ma
+*.mb
+*.stl
+*.ply
+*.usd
+*.usda
+*.usdc
+*.usdz
